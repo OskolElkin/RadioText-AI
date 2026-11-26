@@ -95,3 +95,9 @@ Implementation reports, source files, historical README/changelog and raw eviden
 - Existing deployment notes (retained privately; not published here) — historical backend options are not evidence of a deployed cloud-caption service
 
 No application code, APK build or application test was run for this documentation-only package.
+
+## ЕКЛМН — Цифровая лаборатория
+
+[Портал лаборатории](https://eklmn.lol/) · [Каталог проектов](https://eklmn.lol/#projects) · [Портфолио автора](https://portfolio.eklmn.lol/)
+
+Сделано в России.
